@@ -87,8 +87,7 @@ The source file is [customer_shopping_behavior.csv](./customer_shopping_behavior
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd customer-trends-data-analysis-SQL-Python-PowerBI
+git clone https://github.com/shubhankhiremath/Customer_behaviour_analysis.git
 ```
 
 ### 2. Install Python packages
